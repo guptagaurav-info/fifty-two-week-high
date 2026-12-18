@@ -1,0 +1,4 @@
+data/raw/
+__pycache__/
+.prereg.bundle
+.pytest_cache/
